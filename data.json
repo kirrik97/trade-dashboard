@@ -1,1 +1,1 @@
-{"as_of": "2027-01-01 18:08 MSK", "upl_total": -0.1123999999999992, "positions": [{"inst": "TRX-USDT-SWAP", "side": "long", "size": "0.04", "entry": "0.28656", "upl": -0.1123999999999992, "lev": "5", "sl": 0.25356, "tp": null}], "personal_positions": []}
+{"as_of": "2027-01-01 21:06 MSK", "upl_total": 0.0036000000000014, "positions": [{"inst": "TRX-USDT-SWAP", "side": "long", "size": "0.04", "entry": "0.28656", "upl": 0.0036000000000014, "lev": "5", "sl": 0.25356, "tp": null}], "personal_positions": []}
